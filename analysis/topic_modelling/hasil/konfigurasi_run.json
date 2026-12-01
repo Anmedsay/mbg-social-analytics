@@ -1,9 +1,9 @@
 {
-  "dibuat_utc": "2026-11-25T16:50:39.906136+00:00",
+  "dibuat_utc": "2026-12-01T06:30:16.720387+00:00",
   "dataset": "data/processed/mbg_processed/mbg_processed.csv",
-  "n_korpus_l1": 60495,
-  "n_korpus_l2": 14651,
-  "n_rq2_l2": 7804,
+  "n_korpus_l1": 88951,
+  "n_korpus_l2": 15536,
+  "n_rq2_l2": 8645,
   "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
   "umap": {
     "n_neighbors": 15,
@@ -25,12 +25,12 @@
   "vocab_l1": {
     "min_df": 10,
     "max_df": 0.5,
-    "n": 6009
+    "n": 7136
   },
   "vocab_l2": {
     "min_df": 5,
     "max_df": 0.5,
-    "n": 4391
+    "n": 4299
   },
   "min_docs_provinsi": 100,
   "versi": {

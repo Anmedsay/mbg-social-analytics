@@ -8,6 +8,7 @@ data/raw/x_smoke/
 analysis/topic_modelling/hasil/cache/
 .DS_Store
 data/processed/raw_merged/mbg_merged.csv
+# Dataset hasil prapemrosesan lengkap (~887 MB, melebihi batas 100 MB GitHub)
 data/processed/mbg_processed/mbg_processed.csv
 
 # Kredensial lokal (API key YouTube)
