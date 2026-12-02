@@ -182,3 +182,28 @@ Konfigurasi dan versi library tiap run tersimpan di `analysis/topic_modelling/ha
 | `comments_clean.csv` | 413 MB | `data/interim/youtube/` | Pipeline YouTube | [Google Drive](https://drive.google.com/file/d/1XodX0gF5Ys4rbaT5-kLIDA2Z-g0fnQqL/view?usp=drive_link) |
 | `mbg_merged.csv` | 610 MB | `data/processed/raw_merged/` | Pipeline merge | [Google Drive](https://drive.google.com/file/d/1DJgUZKJmES_pHripBJpS1yk5ZkgiDEzR/view?usp=drive_link) |
 | `mbg_processed.csv` | 887 MB | `data/processed/mbg_processed/` | Prapemrosesan per RQ | [Google Drive](https://drive.google.com/file/d/1VfyK_6EUDLwVF7HN9QUXvdKqZqjkzGYR/view?usp=drive_link) |
+
+## Catatan perbandingan metode RQ3
+
+Perbandingan utama yang disajikan dalam laporan mencakup
+InSet Lexicon (rule-based), Bag-of-Words + Decision Tree
+(machine learning), dan Indonesian RoBERTa (deep learning).
+Ketiganya dievaluasi pada 200 dokumen uji yang sama.
+Pendekatan LLM zero-shot dan few-shot tersedia sebagai kode
+opsional, tetapi belum dijalankan.
+
+Di antara tiga metode perbandingan utama, Indonesian RoBERTa
+memperoleh macro-F1 tertinggi (0,5745), dibandingkan
+Decision Tree (0,4426) dan InSet Lexicon (0,3689).
+
+Eksperimen eksploratif sebelumnya juga menguji
+TF-IDF + Logistic Regression (accuracy 0,840; macro-F1
+sekitar 0,6035) dan Bag-of-Words + Multinomial Naive Bayes
+(accuracy 0,855; macro-F1 sekitar 0,58).
+Keduanya memperoleh hasil agregat lebih tinggi daripada
+RoBERTa, tetapi mengenali lebih sedikit contoh kelas positif
+(2 dan 1 dari 12), dibandingkan RoBERTa (5 dari 12).
+
+Matriks kebingungan eksperimen eksploratif tersebut disimpan
+pada `analysis/sentimen/hasil_perbandingan/eksplorasi_awal/`
+agar terpisah dari keluaran perbandingan utama.
