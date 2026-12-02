@@ -1,0 +1,54 @@
+prov_group,jenis_masalah,residual_dokumen,residual_konteks,konsisten,tetap_signifikan
+Jawa Barat,Kasus keracunan massal & gejala korban,-7.76,-2.27,True,True
+Jawa Barat,"Jam masak, pengiriman & kapasitas dapur",3.24,2.22,True,True
+Jawa Barat,Kebersihan dapur & peralatan makan,4.0,3.63,True,True
+Jawa Barat,Sertifikat & pengawasan dapur (SLHS),2.56,-0.94,False,False
+Jawa Barat,"Alergi & perdebatan klaim ""alergi massal""",7.56,0.74,True,False
+Jawa Barat,Rasa tidak enak & makanan tidak dimakan,-4.29,-0.59,True,False
+Jawa Tengah,Kasus keracunan massal & gejala korban,8.18,5.71,True,True
+Jawa Tengah,"Makanan basi, busuk, atau mentah",-1.58,-2.1,True,False
+Jawa Tengah,Kebersihan dapur & peralatan makan,2.05,-1.08,False,False
+Jawa Tengah,"Alergi & perdebatan klaim ""alergi massal""",2.0,0.12,True,False
+Jawa Tengah,Rasa tidak enak & makanan tidak dimakan,-9.88,-3.9,True,True
+DKI Jakarta,Kasus keracunan massal & gejala korban,-4.18,-8.73,True,True
+DKI Jakarta,"Makanan basi, busuk, atau mentah",4.96,5.07,True,True
+DKI Jakarta,Kebersihan dapur & peralatan makan,-0.01,2.2,False,False
+DKI Jakarta,Temuan bakteri dari uji laboratorium,-3.13,-2.98,True,True
+DKI Jakarta,Sertifikat & pengawasan dapur (SLHS),-0.03,2.01,False,False
+DKI Jakarta,Rasa tidak enak & makanan tidak dimakan,2.65,4.23,True,True
+Jawa Timur,"Makanan basi, busuk, atau mentah",-0.71,-2.39,True,False
+Jawa Timur,"Jam masak, pengiriman & kapasitas dapur",2.79,0.75,True,False
+Jawa Timur,"Alergi & perdebatan klaim ""alergi massal""",-3.5,-0.86,True,False
+Jawa Timur,Rasa tidak enak & makanan tidak dimakan,-2.78,0.65,False,False
+Sumatera Selatan,Kasus keracunan massal & gejala korban,-11.38,0.61,False,False
+Sumatera Selatan,"Makanan basi, busuk, atau mentah",-7.18,-0.82,True,False
+Sumatera Selatan,Kebersihan dapur & peralatan makan,-4.68,-1.24,True,False
+Sumatera Selatan,Temuan bakteri dari uji laboratorium,-5.68,-1.25,True,False
+Sumatera Selatan,Sertifikat & pengawasan dapur (SLHS),-9.68,-0.82,True,False
+Sumatera Selatan,"Alergi & perdebatan klaim ""alergi massal""",-3.64,-0.62,True,False
+Sumatera Selatan,Rasa tidak enak & makanan tidak dimakan,30.0,2.76,True,True
+Sumatera Utara,Kasus keracunan massal & gejala korban,3.17,2.27,True,True
+Sumatera Utara,"Jam masak, pengiriman & kapasitas dapur",-2.57,-1.17,True,False
+Sumatera Utara,Kebersihan dapur & peralatan makan,-2.49,-1.27,True,False
+Sumatera Utara,Temuan bakteri dari uji laboratorium,5.77,2.27,True,True
+Sumatera Utara,Sertifikat & pengawasan dapur (SLHS),4.17,1.06,True,False
+Sumatera Utara,Rasa tidak enak & makanan tidak dimakan,-5.46,-2.83,True,True
+Daerah Istimewa Yogyakarta,Kasus keracunan massal & gejala korban,4.21,1.52,True,False
+Daerah Istimewa Yogyakarta,"Jam masak, pengiriman & kapasitas dapur",3.29,0.09,True,False
+Daerah Istimewa Yogyakarta,Temuan bakteri dari uji laboratorium,1.52,2.7,True,False
+Daerah Istimewa Yogyakarta,"Alergi & perdebatan klaim ""alergi massal""",-2.15,-0.53,True,False
+Daerah Istimewa Yogyakarta,Rasa tidak enak & makanan tidak dimakan,-4.83,-1.88,True,False
+Banten,Kasus keracunan massal & gejala korban,-3.51,-4.34,True,True
+Banten,Kebersihan dapur & peralatan makan,6.55,1.26,True,False
+Banten,Temuan bakteri dari uji laboratorium,2.74,2.67,True,True
+Banten,Sertifikat & pengawasan dapur (SLHS),-1.12,-2.09,True,False
+Banten,"Alergi & perdebatan klaim ""alergi massal""",-2.15,-1.1,True,False
+Banten,Rasa tidak enak & makanan tidak dimakan,-1.17,4.12,False,False
+Nusa Tenggara Barat,"Jam masak, pengiriman & kapasitas dapur",-2.04,-1.85,True,False
+Nusa Tenggara Barat,Kebersihan dapur & peralatan makan,-2.66,-1.56,True,False
+Nusa Tenggara Barat,Rasa tidak enak & makanan tidak dimakan,7.17,0.29,True,False
+Provinsi lainnya,Kasus keracunan massal & gejala korban,12.69,4.06,True,True
+Provinsi lainnya,"Jam masak, pengiriman & kapasitas dapur",-5.3,-2.6,True,True
+Provinsi lainnya,Kebersihan dapur & peralatan makan,-2.28,-2.36,True,True
+Provinsi lainnya,Temuan bakteri dari uji laboratorium,-1.55,-2.24,True,False
+Provinsi lainnya,Rasa tidak enak & makanan tidak dimakan,-4.76,0.06,False,False

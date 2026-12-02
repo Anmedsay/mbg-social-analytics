@@ -1,0 +1,9 @@
+jenis_masalah,dokumen,proporsi,topik
+Kasus keracunan massal & gejala korban,2401,0.155,"1, 13, 14"
+"Makanan basi, busuk, atau mentah",2335,0.15,"4, 9, 12"
+"Jam masak, pengiriman & kapasitas dapur",1822,0.117,"7, 8"
+Kebersihan dapur & peralatan makan,1052,0.068,6
+Temuan bakteri dari uji laboratorium,799,0.051,10
+Sertifikat & pengawasan dapur (SLHS),2520,0.162,"3, 5"
+"Alergi & perdebatan klaim ""alergi massal""",368,0.024,11
+Rasa tidak enak & makanan tidak dimakan,4239,0.273,"0, 2"
