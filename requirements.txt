@@ -15,3 +15,7 @@ umap-learn>=0.5
 bertopic>=0.16,<1
 sentence-transformers>=3
 torch>=2.2
+# Analisis sentimen (analysis/sentimen)
+transformers>=4.40
+# Opsional: eksperimen LLM zero/few-shot (RUN_LLM = True) dan pemasangan Playwright (otomatis oleh notebook X)
+# openai>=1
